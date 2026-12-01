@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-30T12:43:19.135007",
+  "updated_at": "2026-12-01T05:26:17.537748",
   "source": "scraper-natu-v10",
   "city": "La Plata",
-  "total": 26,
+  "total": 19,
   "events": [
     {
       "title": "CASANOVAS / NORMA",
@@ -200,19 +200,6 @@
       "id": 15
     },
     {
-      "title": "Chango Spasiuk",
-      "cat": "recital",
-      "date": "",
-      "time": "21:00",
-      "venue": "Casa Metro La Plata",
-      "city": "La Plata",
-      "source": "Casa Metro",
-      "sourceKey": "casametro",
-      "url": "https://casametro.com.ar/evento/chango-spasiuk/",
-      "flyer": "https://casametro.com.ar/wp-content/uploads/2026/10/1600x1000_spa.png",
-      "id": 16
-    },
-    {
       "title": "COMPRARObrasTeatrosEticketBeneficiosTérminos y condiciones",
       "cat": "teatro",
       "date": "",
@@ -223,20 +210,7 @@
       "sourceKey": "plateanet",
       "url": "https://www.plateanet.com/reportes",
       "flyer": "https://www.plateanet.comassets/footer/footer_flecha.svg",
-      "id": 17
-    },
-    {
-      "title": "Dan Tumburús | Estoy bien, gracias",
-      "cat": "recital",
-      "date": "",
-      "time": "21:00",
-      "venue": "Casa Metro La Plata",
-      "city": "La Plata",
-      "source": "Casa Metro",
-      "sourceKey": "casametro",
-      "url": "https://casametro.com.ar/evento/dan-tumburus-estoy-bien-gracias/",
-      "flyer": "https://casametro.com.ar/wp-content/uploads/2026/10/web_dan.png",
-      "id": 18
+      "id": 16
     },
     {
       "title": "encontranos en",
@@ -249,20 +223,7 @@
       "sourceKey": "teatrometrolp",
       "url": "https://www.teatrometrolp.com.ar/",
       "flyer": "https://www.teatrometrolp.com.ar/sistema/uploads/366/images738964656557.png",
-      "id": 19
-    },
-    {
-      "title": "Fernando Cabrera & Hugo Fattoruso",
-      "cat": "recital",
-      "date": "",
-      "time": "21:00",
-      "venue": "Casa Metro La Plata",
-      "city": "La Plata",
-      "source": "Casa Metro",
-      "sourceKey": "casametro",
-      "url": "https://casametro.com.ar/evento/fernando-cabrera-y-hugo-fattoruso/",
-      "flyer": "https://casametro.com.ar/wp-content/uploads/2026/08/WEB_-fattoruso-y-cabrera.png",
-      "id": 20
+      "id": 17
     },
     {
       "title": "Inicio(current)EL TEATROCARTELERANOTICIASCONTACTO",
@@ -275,46 +236,7 @@
       "sourceKey": "teatrometrolp",
       "url": "https://www.teatrometrolp.com.ar/",
       "flyer": "https://www.teatrometrolp.com.ar/sistema/uploads/366/images738964656557.png",
-      "id": 21
-    },
-    {
-      "title": "Instalación I",
-      "cat": "arte",
-      "date": "",
-      "time": "20:30",
-      "venue": "Casa Metro La Plata",
-      "city": "La Plata",
-      "source": "Casa Metro",
-      "sourceKey": "casametro",
-      "url": "https://casametro.com.ar/evento/instalacion-i-10-diciembre/",
-      "flyer": "https://casametro.com.ar/wp-content/uploads/2026/11/web_arquicuarteto-1.png",
-      "id": 22
-    },
-    {
-      "title": "Juan Solá- Unipersonal",
-      "cat": "teatro",
-      "date": "",
-      "time": "20:00",
-      "venue": "Casa Metro La Plata",
-      "city": "La Plata",
-      "source": "Casa Metro",
-      "sourceKey": "casametro",
-      "url": "https://casametro.com.ar/evento/juan-sola-unipersonal/",
-      "flyer": "https://casametro.com.ar/wp-content/uploads/2026/10/webjuan-sola-info.png",
-      "id": 23
-    },
-    {
-      "title": "Música como en casa – Gato Luna",
-      "cat": "recital",
-      "date": "",
-      "time": "21:00",
-      "venue": "Casa Metro La Plata",
-      "city": "La Plata",
-      "source": "Casa Metro",
-      "sourceKey": "casametro",
-      "url": "https://casametro.com.ar/evento/musica-como-en-casa-gato-luna/",
-      "flyer": "https://casametro.com.ar/wp-content/uploads/2026/09/gato_1600x1000-1.jpg",
-      "id": 24
+      "id": 18
     },
     {
       "title": "Teatro Metro.Todos Los Derechos Reservados.",
@@ -327,20 +249,7 @@
       "sourceKey": "teatrometrolp",
       "url": "http://www.misticastudio.com",
       "flyer": "https://www.teatrometrolp.com.arimages/mistica-logo.png",
-      "id": 25
-    },
-    {
-      "title": "Xeito Novo",
-      "cat": "recital",
-      "date": "",
-      "time": "21:00",
-      "venue": "Casa Metro La Plata",
-      "city": "La Plata",
-      "source": "Casa Metro",
-      "sourceKey": "casametro",
-      "url": "https://casametro.com.ar/evento/xeito-novo/",
-      "flyer": "https://casametro.com.ar/wp-content/uploads/2026/10/webxeito-novo-1.png",
-      "id": 26
+      "id": 19
     }
   ]
 }
