@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-03T10:56:41.839611",
+  "updated_at": "2026-12-04T08:50:21.450634",
   "source": "scraper-natu-v10",
   "city": "La Plata",
-  "total": 29,
+  "total": 30,
   "events": [
     {
       "title": "CASANOVAS / NORMA",
@@ -44,6 +44,19 @@
       "id": 3
     },
     {
+      "title": "DOMINGO PREFERIADO 11.11 x Bastarda",
+      "cat": "festival",
+      "date": "2026-12-06",
+      "time": "23:59",
+      "venue": "",
+      "city": "La Plata",
+      "source": "CatPass",
+      "sourceKey": "catpass",
+      "url": "https://catpass.net/eventos",
+      "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/DOMINGO_Flyer_FEED-4b1261d2-5a74-4787-8d9a-77774f079a20.webp?alt=media&token=8e318c47-1460-47c5-baf8-be9510ea4f4b",
+      "id": 4
+    },
+    {
       "title": "LA PLATA SPORT - AFTER",
       "cat": "recital",
       "date": "2026-12-07",
@@ -54,7 +67,7 @@
       "sourceKey": "catpass",
       "url": "https://catpass.net/eventos",
       "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/IMG_2011-6427f4df-9740-4b7b-af52-9cd3b149cc39.webp?alt=media&token=3c51b594-90ec-49ac-bde6-266371c07cc3",
-      "id": 4
+      "id": 5
     },
     {
       "title": "FULGOR - La despedida ❤️‍🩹",
@@ -67,7 +80,7 @@
       "sourceKey": "catpass",
       "url": "https://catpass.net/eventos",
       "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/LA%20DESPEDIDA-ff8d0fac-6a7b-4f55-be15-212fe3994a78.webp?alt=media&token=49ae409c-a0fa-48c0-91f3-a03b483f04c7",
-      "id": 5
+      "id": 6
     },
     {
       "title": "K4 + JAI YIA + FRAXU / CDG",
@@ -80,7 +93,7 @@
       "sourceKey": "catpass",
       "url": "https://catpass.net/eventos",
       "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/IMG_6087-7a3f811b-4ed6-4e7b-a538-3ba277c0d6fe.webp?alt=media&token=d84baa3c-a555-4bb1-b996-6603d386c7c9",
-      "id": 6
+      "id": 7
     },
     {
       "title": "ATRAKO URGENTE",
@@ -92,8 +105,8 @@
       "source": "CatPass",
       "sourceKey": "catpass",
       "url": "https://catpass.net/eventos",
-      "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/BANNER%20ATRAKOXURGENTE%20DICIEMBRE-46cccd74-3208-4306-883a-bda6f88dabf6.webp?alt=media&token=4e99b34c-eca1-442d-b4ff-7562d0a4523a",
-      "id": 7
+      "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/ATRAKOXURGENTE_DICIEMBRE_FINAL_2-6c7a00e1-ee46-451b-966c-14a60e7d9163.webp?alt=media&token=7ef6f062-e7c5-4c14-afa3-2f0a91ad082b",
+      "id": 8
     },
     {
       "title": "Las ligas menores/La teoría del caos/OK pirámides",
@@ -106,7 +119,7 @@
       "sourceKey": "catpass",
       "url": "https://catpass.net/eventos",
       "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/OKPI-CDG-LP-6e590d78-d509-4572-b314-ae0e694fc938.webp?alt=media&token=34502880-f407-4214-aef3-d7bbf974860e",
-      "id": 8
+      "id": 9
     },
     {
       "title": "Joaco Burgos en la Plata",
@@ -119,7 +132,7 @@
       "sourceKey": "catpass",
       "url": "https://catpass.net/eventos",
       "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/1.1%20JOACO%20LP%20I-619159a1-1d74-4a78-bf81-cdaff3c87be6.webp?alt=media&token=14e8f7d2-7be7-42b1-9971-0c398c8c6c87",
-      "id": 9
+      "id": 10
     },
     {
       "title": "CANTAMOS FATAL FIESTA KARAOKE  CON CHARO LOPEZ",
@@ -132,7 +145,7 @@
       "sourceKey": "catpass",
       "url": "https://catpass.net/eventos",
       "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/Cantamos-fatal-ciudad-de-gatos-18-12-798f5e26-e2f9-468d-be55-318352812605.webp?alt=media&token=48b0fb15-fd2d-447b-9703-3b288349aeb5",
-      "id": 10
+      "id": 11
     },
     {
       "title": "DUM CHICA en CIUDAD DE GATOS - 18/12",
@@ -145,7 +158,7 @@
       "sourceKey": "catpass",
       "url": "https://catpass.net/eventos",
       "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/FEED-a6f57a56-c501-43f9-90a1-61a7271983dd.webp?alt=media&token=189bf231-cbe5-43a7-b743-b0d9c7aa220d",
-      "id": 11
+      "id": 12
     },
     {
       "title": "+ GATEO ft SINDICATO ARG de BOLEROS / MISS BOLIVIA / DENIS Y LAS PERLAS",
@@ -158,7 +171,7 @@
       "sourceKey": "catpass",
       "url": "https://catpass.net/eventos",
       "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/WhatsApp%20Image%202026-11-19%20at%2015.00.32-f148d6b4-c5fd-4303-890e-52dd393b0acd.webp?alt=media&token=8cb761ac-6c58-4d89-8595-ed727ba06216",
-      "id": 12
+      "id": 13
     },
     {
       "title": "Winona Riders",
@@ -171,7 +184,7 @@
       "sourceKey": "catpass",
       "url": "https://catpass.net/eventos",
       "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/La%20Plata%20feed-dbbdbc05-6316-42cd-bfe5-8223e721d566.webp?alt=media&token=84b5a7d7-7c84-4a83-bcc4-51da884da0c5",
-      "id": 13
+      "id": 14
     },
     {
       "title": "THESSINIESTROS presenta HAMBRE",
@@ -184,7 +197,7 @@
       "sourceKey": "catpass",
       "url": "https://catpass.net/eventos",
       "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/thessiniestros-PRESENTA-HAMBRE-9ac8b3c7-10b2-4942-ad3d-bbcc916aebc7.webp?alt=media&token=5b77324c-ea99-4f69-8b25-a67d6b6c3878",
-      "id": 14
+      "id": 15
     },
     {
       "title": "MORTAL KUMBIA",
@@ -197,7 +210,7 @@
       "sourceKey": "catpass",
       "url": "https://catpass.net/eventos",
       "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/IMG_1992-d408053b-f509-488f-a8c0-0d30e4387991.webp?alt=media&token=c72332aa-2dfa-4b23-9b9b-fb562911d277",
-      "id": 15
+      "id": 16
     },
     {
       "title": "INTRA - Fin de Año",
@@ -209,8 +222,8 @@
       "source": "CatPass",
       "sourceKey": "catpass",
       "url": "https://catpass.net/eventos",
-      "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/IMG_9964-e4ee2bf4-075d-4e69-af67-d03367aa5e5b.webp?alt=media&token=35157e06-4b09-499c-a397-bc1085421589",
-      "id": 16
+      "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/AN%CC%83O%20NUEVO%20FEED%20(1)-2fa6bd28-230b-42fa-947e-2b689e79e38f.webp?alt=media&token=cded0b5f-818c-4237-8026-15f1fa202aa1",
+      "id": 17
     },
     {
       "title": "404",
@@ -223,7 +236,7 @@
       "sourceKey": "passline",
       "url": "https://www.passline.com/",
       "flyer": "https://www.passline.com/error-400/img/passline-01.png",
-      "id": 17
+      "id": 18
     },
     {
       "title": "Botón de Arrep.",
@@ -236,7 +249,7 @@
       "sourceKey": "plateanet",
       "url": "http://qr.afip.gob.ar/?qr=kwtNgkcpGIa54lJJxVAn0A,,",
       "flyer": "https://www.plateanet.com./assets/footer/comodo_2021.svg",
-      "id": 18
+      "id": 19
     },
     {
       "title": "Chango Spasiuk",
@@ -249,7 +262,7 @@
       "sourceKey": "casametro",
       "url": "https://casametro.com.ar/evento/chango-spasiuk/",
       "flyer": "https://casametro.com.ar/wp-content/uploads/2026/10/1600x1000_spa.png",
-      "id": 19
+      "id": 20
     },
     {
       "title": "COMPRARObrasTeatrosEticketBeneficiosTérminos y condiciones",
@@ -262,19 +275,6 @@
       "sourceKey": "plateanet",
       "url": "https://www.plateanet.com/reportes",
       "flyer": "https://www.plateanet.comassets/footer/footer_flecha.svg",
-      "id": 20
-    },
-    {
-      "title": "Dan Tumburús | Estoy bien, gracias",
-      "cat": "recital",
-      "date": "",
-      "time": "21:00",
-      "venue": "Casa Metro La Plata",
-      "city": "La Plata",
-      "source": "Casa Metro",
-      "sourceKey": "casametro",
-      "url": "https://casametro.com.ar/evento/dan-tumburus-estoy-bien-gracias/",
-      "flyer": "https://casametro.com.ar/wp-content/uploads/2026/10/web_dan.png",
       "id": 21
     },
     {
@@ -291,6 +291,19 @@
       "id": 22
     },
     {
+      "title": "Esquirlas ASM - Aniversario 5 - La Plata",
+      "cat": "recital",
+      "date": "",
+      "time": "21:00",
+      "venue": "",
+      "city": "La Plata",
+      "source": "Alpogo",
+      "sourceKey": "alpogo",
+      "url": "https://alpogo.com/evento/esquirlas-asm-aniversario-5-la-plata-29315",
+      "flyer": "https://imagenes.alpogo.com/eventos/d94eee1d-abfe-44a3-8788-8fa10ebf1419.webp",
+      "id": 23
+    },
+    {
       "title": "Inicio(current)EL TEATROCARTELERANOTICIASCONTACTO",
       "cat": "teatro",
       "date": "",
@@ -301,7 +314,7 @@
       "sourceKey": "teatrometrolp",
       "url": "https://www.teatrometrolp.com.ar/",
       "flyer": "https://www.teatrometrolp.com.ar/sistema/uploads/366/images738964656557.png",
-      "id": 23
+      "id": 24
     },
     {
       "title": "Instalación I",
@@ -314,7 +327,7 @@
       "sourceKey": "casametro",
       "url": "https://casametro.com.ar/evento/instalacion-i-10-diciembre/",
       "flyer": "https://casametro.com.ar/wp-content/uploads/2026/11/web_arquicuarteto-1.png",
-      "id": 24
+      "id": 25
     },
     {
       "title": "Juan Solá- Unipersonal",
@@ -327,7 +340,7 @@
       "sourceKey": "casametro",
       "url": "https://casametro.com.ar/evento/juan-sola-unipersonal/",
       "flyer": "https://casametro.com.ar/wp-content/uploads/2026/10/webjuan-sola-info.png",
-      "id": 25
+      "id": 26
     },
     {
       "title": "Música como en casa – Gato Luna",
@@ -340,7 +353,7 @@
       "sourceKey": "casametro",
       "url": "https://casametro.com.ar/evento/musica-como-en-casa-gato-luna/",
       "flyer": "https://casametro.com.ar/wp-content/uploads/2026/09/gato_1600x1000-1.jpg",
-      "id": 26
+      "id": 27
     },
     {
       "title": "NÉLIDA CORRALÓN  [oportunidad única]",
@@ -353,7 +366,7 @@
       "sourceKey": "casametro",
       "url": "https://casametro.com.ar/evento/nelida-corralon-oportunidad-unica/",
       "flyer": "https://casametro.com.ar/wp-content/uploads/2026/12/web-copianelida-corralon-V2.png",
-      "id": 27
+      "id": 28
     },
     {
       "title": "Teatro Metro.Todos Los Derechos Reservados.",
@@ -366,7 +379,7 @@
       "sourceKey": "teatrometrolp",
       "url": "http://www.misticastudio.com",
       "flyer": "https://www.teatrometrolp.com.arimages/mistica-logo.png",
-      "id": 28
+      "id": 29
     },
     {
       "title": "Xeito Novo",
@@ -379,7 +392,7 @@
       "sourceKey": "casametro",
       "url": "https://casametro.com.ar/evento/xeito-novo/",
       "flyer": "https://casametro.com.ar/wp-content/uploads/2026/10/webxeito-novo-1.png",
-      "id": 29
+      "id": 30
     }
   ]
 }
