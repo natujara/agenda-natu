@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-05T02:50:52.956956",
+  "updated_at": "2026-12-05T11:26:15.104331",
   "source": "scraper-natu-v10",
   "city": "La Plata",
-  "total": 29,
+  "total": 28,
   "events": [
     {
       "title": "ISLA MUJERES - MORA - + GATEO",
@@ -239,19 +239,6 @@
       "id": 18
     },
     {
-      "title": "Chango Spasiuk",
-      "cat": "recital",
-      "date": "",
-      "time": "21:00",
-      "venue": "Casa Metro La Plata",
-      "city": "La Plata",
-      "source": "Casa Metro",
-      "sourceKey": "casametro",
-      "url": "https://casametro.com.ar/evento/chango-spasiuk/",
-      "flyer": "https://casametro.com.ar/wp-content/uploads/2026/10/1600x1000_spa.png",
-      "id": 19
-    },
-    {
       "title": "COMPRARObrasTeatrosEticketBeneficiosTérminos y condiciones",
       "cat": "teatro",
       "date": "",
@@ -262,7 +249,7 @@
       "sourceKey": "plateanet",
       "url": "https://www.plateanet.com/reportes",
       "flyer": "https://www.plateanet.comassets/footer/footer_flecha.svg",
-      "id": 20
+      "id": 19
     },
     {
       "title": "encontranos en",
@@ -275,20 +262,7 @@
       "sourceKey": "teatrometrolp",
       "url": "https://www.teatrometrolp.com.ar/",
       "flyer": "https://www.teatrometrolp.com.ar/sistema/uploads/366/images738964656557.png",
-      "id": 21
-    },
-    {
-      "title": "Esquirlas ASM - Aniversario 5 - La Plata",
-      "cat": "recital",
-      "date": "",
-      "time": "21:00",
-      "venue": "",
-      "city": "La Plata",
-      "source": "Alpogo",
-      "sourceKey": "alpogo",
-      "url": "https://alpogo.com/evento/esquirlas-asm-aniversario-5-la-plata-29315",
-      "flyer": "https://imagenes.alpogo.com/eventos/d94eee1d-abfe-44a3-8788-8fa10ebf1419.webp",
-      "id": 22
+      "id": 20
     },
     {
       "title": "Inicio(current)EL TEATROCARTELERANOTICIASCONTACTO",
@@ -301,7 +275,7 @@
       "sourceKey": "teatrometrolp",
       "url": "https://www.teatrometrolp.com.ar/",
       "flyer": "https://www.teatrometrolp.com.ar/sistema/uploads/366/images738964656557.png",
-      "id": 23
+      "id": 21
     },
     {
       "title": "Instalación I",
@@ -314,7 +288,7 @@
       "sourceKey": "casametro",
       "url": "https://casametro.com.ar/evento/instalacion-i-10-diciembre/",
       "flyer": "https://casametro.com.ar/wp-content/uploads/2026/11/web_arquicuarteto-1.png",
-      "id": 24
+      "id": 22
     },
     {
       "title": "Juan Solá- Unipersonal",
@@ -327,7 +301,7 @@
       "sourceKey": "casametro",
       "url": "https://casametro.com.ar/evento/juan-sola-unipersonal/",
       "flyer": "https://casametro.com.ar/wp-content/uploads/2026/10/webjuan-sola-info.png",
-      "id": 25
+      "id": 23
     },
     {
       "title": "Música como en casa – Gato Luna",
@@ -340,7 +314,7 @@
       "sourceKey": "casametro",
       "url": "https://casametro.com.ar/evento/musica-como-en-casa-gato-luna/",
       "flyer": "https://casametro.com.ar/wp-content/uploads/2026/09/gato_1600x1000-1.jpg",
-      "id": 26
+      "id": 24
     },
     {
       "title": "NÉLIDA CORRALÓN  [oportunidad única]",
@@ -353,7 +327,7 @@
       "sourceKey": "casametro",
       "url": "https://casametro.com.ar/evento/nelida-corralon-oportunidad-unica/",
       "flyer": "https://casametro.com.ar/wp-content/uploads/2026/12/web-copianelida-corralon-V2.png",
-      "id": 27
+      "id": 25
     },
     {
       "title": "Teatro Metro.Todos Los Derechos Reservados.",
@@ -366,7 +340,20 @@
       "sourceKey": "teatrometrolp",
       "url": "http://www.misticastudio.com",
       "flyer": "https://www.teatrometrolp.com.arimages/mistica-logo.png",
-      "id": 28
+      "id": 26
+    },
+    {
+      "title": "Teresa Parodi en La Plata",
+      "cat": "recital",
+      "date": "",
+      "time": "20:30",
+      "venue": "",
+      "city": "La Plata",
+      "source": "Alpogo",
+      "sourceKey": "alpogo",
+      "url": "https://alpogo.com/evento/teresa-parodi-en-la-plata-29886",
+      "flyer": "https://imagenes.alpogo.com/eventos/e61c8986-cb57-4a14-90f3-4b3258804262.webp",
+      "id": 27
     },
     {
       "title": "Xeito Novo",
@@ -379,7 +366,7 @@
       "sourceKey": "casametro",
       "url": "https://casametro.com.ar/evento/xeito-novo/",
       "flyer": "https://casametro.com.ar/wp-content/uploads/2026/10/webxeito-novo-1.png",
-      "id": 29
+      "id": 28
     }
   ]
 }
