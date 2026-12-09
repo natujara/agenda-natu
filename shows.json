@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-08T21:08:04.541072",
+  "updated_at": "2026-12-09T05:29:46.665466",
   "source": "scraper-natu-v10",
   "city": "La Plata",
-  "total": 22,
+  "total": 19,
   "events": [
     {
       "title": "FULGOR - La despedida ❤️‍🩹",
@@ -239,32 +239,6 @@
       "id": 18
     },
     {
-      "title": "Instalación I",
-      "cat": "arte",
-      "date": "",
-      "time": "20:30",
-      "venue": "Casa Metro La Plata",
-      "city": "La Plata",
-      "source": "Casa Metro",
-      "sourceKey": "casametro",
-      "url": "https://casametro.com.ar/evento/instalacion-i-11-diciembre/",
-      "flyer": "https://casametro.com.ar/wp-content/uploads/2026/11/web_arquicuarteto-1.png",
-      "id": 19
-    },
-    {
-      "title": "NÉLIDA CORRALÓN  [oportunidad única]",
-      "cat": "recital",
-      "date": "",
-      "time": "21:00",
-      "venue": "Casa Metro La Plata",
-      "city": "La Plata",
-      "source": "Casa Metro",
-      "sourceKey": "casametro",
-      "url": "https://casametro.com.ar/evento/nelida-corralon-oportunidad-unica/",
-      "flyer": "https://casametro.com.ar/wp-content/uploads/2026/12/web-copianelida-corralon-V2.png",
-      "id": 20
-    },
-    {
       "title": "Teatro Metro.Todos Los Derechos Reservados.",
       "cat": "teatro",
       "date": "",
@@ -275,20 +249,7 @@
       "sourceKey": "teatrometrolp",
       "url": "http://www.misticastudio.com",
       "flyer": "https://www.teatrometrolp.com.arimages/mistica-logo.png",
-      "id": 21
-    },
-    {
-      "title": "Xeito Novo",
-      "cat": "recital",
-      "date": "",
-      "time": "21:00",
-      "venue": "Casa Metro La Plata",
-      "city": "La Plata",
-      "source": "Casa Metro",
-      "sourceKey": "casametro",
-      "url": "https://casametro.com.ar/evento/xeito-novo/",
-      "flyer": "https://casametro.com.ar/wp-content/uploads/2026/10/webxeito-novo-1.png",
-      "id": 22
+      "id": 19
     }
   ]
 }
