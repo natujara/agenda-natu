@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-13T00:52:35.245661",
+  "updated_at": "2026-12-13T16:58:41.442163",
   "source": "scraper-natu-v10",
   "city": "La Plata",
-  "total": 23,
+  "total": 24,
   "events": [
     {
       "title": "Concierto de Cámara | Siro Bellisomi y Javier Mas | Domingo 13/12 | 18:00",
@@ -239,6 +239,19 @@
       "id": 18
     },
     {
+      "title": "Doble presentación de disco: Fran Cadierno / Matias J. Olmedo",
+      "cat": "recital",
+      "date": "",
+      "time": "20:00",
+      "venue": "",
+      "city": "La Plata",
+      "source": "Alpogo",
+      "sourceKey": "alpogo",
+      "url": "https://alpogo.com/evento/doble-presentacion-de-disco-fran-cadierno-matias-j-olmedo-30485",
+      "flyer": "https://imagenes.alpogo.com/eventos/21eb967f-abb3-4088-9f32-f81a87cec919.webp",
+      "id": 19
+    },
+    {
       "title": "encontranos en",
       "cat": "recital",
       "date": "",
@@ -249,7 +262,20 @@
       "sourceKey": "teatrometrolp",
       "url": "https://www.teatrometrolp.com.ar/",
       "flyer": "https://www.teatrometrolp.com.ar/sistema/uploads/366/images738964656557.png",
-      "id": 19
+      "id": 20
+    },
+    {
+      "title": "Hermann y Mal Momento en Blondie La Plata",
+      "cat": "recital",
+      "date": "",
+      "time": "20:00",
+      "venue": "",
+      "city": "La Plata",
+      "source": "Alpogo",
+      "sourceKey": "alpogo",
+      "url": "https://alpogo.com/evento/hermann-y-mal-momento-en-blondie-la-plata-30317",
+      "flyer": "https://imagenes.alpogo.com/eventos/39325a47-ca57-4e33-932a-2f055e0bca20.webp",
+      "id": 21
     },
     {
       "title": "Inicio(current)EL TEATROCARTELERANOTICIASCONTACTO",
@@ -262,7 +288,7 @@
       "sourceKey": "teatrometrolp",
       "url": "https://www.teatrometrolp.com.ar/",
       "flyer": "https://www.teatrometrolp.com.ar/sistema/uploads/366/images738964656557.png",
-      "id": 20
+      "id": 22
     },
     {
       "title": "NÉLIDA CORRALÓN  [oportunidad única]",
@@ -275,7 +301,7 @@
       "sourceKey": "casametro",
       "url": "https://casametro.com.ar/evento/nelida-corralon-oportunidad-unica/",
       "flyer": "https://casametro.com.ar/wp-content/uploads/2026/12/web-copianelida-corralon-V2.png",
-      "id": 21
+      "id": 23
     },
     {
       "title": "Teatro Metro.Todos Los Derechos Reservados.",
@@ -288,20 +314,7 @@
       "sourceKey": "teatrometrolp",
       "url": "http://www.misticastudio.com",
       "flyer": "https://www.teatrometrolp.com.arimages/mistica-logo.png",
-      "id": 22
-    },
-    {
-      "title": "Xeito Novo",
-      "cat": "recital",
-      "date": "",
-      "time": "21:00",
-      "venue": "Casa Metro La Plata",
-      "city": "La Plata",
-      "source": "Casa Metro",
-      "sourceKey": "casametro",
-      "url": "https://casametro.com.ar/evento/xeito-novo/",
-      "flyer": "https://casametro.com.ar/wp-content/uploads/2026/10/webxeito-novo-1.png",
-      "id": 23
+      "id": 24
     }
   ]
 }
