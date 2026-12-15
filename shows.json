@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-14T09:23:56.814716",
+  "updated_at": "2026-12-15T11:54:55.894541",
   "source": "scraper-natu-v10",
   "city": "La Plata",
-  "total": 22,
+  "total": 21,
   "events": [
     {
       "title": "La Rubia Peronista | Martes 15/12 | 20:00",
@@ -131,7 +131,7 @@
       "source": "CatPass",
       "sourceKey": "catpass",
       "url": "https://catpass.net/eventos",
-      "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/thessiniestros-PRESENTA-HAMBRE-9ac8b3c7-10b2-4942-ad3d-bbcc916aebc7.webp?alt=media&token=5b77324c-ea99-4f69-8b25-a67d6b6c3878",
+      "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/ciudad-de-gatos-historia-efbc93f5-f1ee-4b92-a881-3390e6fcf688.webp?alt=media&token=3ffd8d0c-4814-48e6-ab91-f8904604ce5d",
       "id": 10
     },
     {
@@ -276,19 +276,6 @@
       "url": "http://www.misticastudio.com",
       "flyer": "https://www.teatrometrolp.com.arimages/mistica-logo.png",
       "id": 21
-    },
-    {
-      "title": "VIE 18/12 - BRATTERS EN LA PLATA",
-      "cat": "recital",
-      "date": "",
-      "time": "20:00",
-      "venue": "",
-      "city": "La Plata",
-      "source": "Alpogo",
-      "sourceKey": "alpogo",
-      "url": "https://alpogo.com/evento/vie-1812-bratters-en-la-plata-30585",
-      "flyer": "https://imagenes.alpogo.com/eventos/0a5dba0c-37e5-4286-a5c3-2e825b8e5a35.webp",
-      "id": 22
     }
   ]
 }
