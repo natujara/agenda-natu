@@ -1,22 +1,9 @@
 {
-  "updated_at": "2026-12-15T11:54:55.894541",
+  "updated_at": "2026-12-16T07:23:31.026434",
   "source": "scraper-natu-v10",
   "city": "La Plata",
-  "total": 21,
+  "total": 20,
   "events": [
-    {
-      "title": "La Rubia Peronista | Martes 15/12 | 20:00",
-      "cat": "arte",
-      "date": "2026-12-15",
-      "time": "20:00",
-      "venue": "Teatro Argentino — Astor Piazzolla",
-      "city": "La Plata",
-      "source": "Teatro Argentino",
-      "sourceKey": "teatroargentino",
-      "url": "https://teatroargentino.gba.gob.ar/meets/no-season",
-      "flyer": "",
-      "id": 1
-    },
     {
       "title": "Taller Coreográfico 2026: “Watashi Wakaranai” y “Contra el olvido del mundo” | Miércoles 16/12 | 20:00",
       "cat": "recital",
@@ -28,7 +15,7 @@
       "sourceKey": "teatroargentino",
       "url": "https://teatroargentino.gba.gob.ar/meets/no-season",
       "flyer": "",
-      "id": 2
+      "id": 1
     },
     {
       "title": "Taller Coreográfico 2026: “Watashi Wakaranai” y “Contra el olvido del mundo” | Jueves 17/12 | 20:00",
@@ -41,7 +28,7 @@
       "sourceKey": "teatroargentino",
       "url": "https://teatroargentino.gba.gob.ar/meets/no-season",
       "flyer": "",
-      "id": 3
+      "id": 2
     },
     {
       "title": "CANTAMOS FATAL FIESTA KARAOKE  CON CHARO LOPEZ",
@@ -54,7 +41,7 @@
       "sourceKey": "catpass",
       "url": "https://catpass.net/eventos",
       "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/Cantamos-fatal-ciudad-de-gatos-18-12-798f5e26-e2f9-468d-be55-318352812605.webp?alt=media&token=48b0fb15-fd2d-447b-9703-3b288349aeb5",
-      "id": 4
+      "id": 3
     },
     {
       "title": "DUM CHICA en CIUDAD DE GATOS - 18/12",
@@ -67,7 +54,7 @@
       "sourceKey": "catpass",
       "url": "https://catpass.net/eventos",
       "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/FEED-a6f57a56-c501-43f9-90a1-61a7271983dd.webp?alt=media&token=189bf231-cbe5-43a7-b743-b0d9c7aa220d",
-      "id": 5
+      "id": 4
     },
     {
       "title": "+ GATEO ft SINDICATO ARG de BOLEROS / MISS BOLIVIA / DENIS Y LAS PERLAS",
@@ -80,7 +67,7 @@
       "sourceKey": "catpass",
       "url": "https://catpass.net/eventos",
       "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/WhatsApp%20Image%202026-11-19%20at%2015.00.32-f148d6b4-c5fd-4303-890e-52dd393b0acd.webp?alt=media&token=8cb761ac-6c58-4d89-8595-ed727ba06216",
-      "id": 6
+      "id": 5
     },
     {
       "title": "Taller Coreográfico 2026: “Watashi Wakaranai” y “Contra el olvido del mundo” | Sábado 19/12 | 20:00",
@@ -93,7 +80,7 @@
       "sourceKey": "teatroargentino",
       "url": "https://teatroargentino.gba.gob.ar/meets/no-season",
       "flyer": "",
-      "id": 7
+      "id": 6
     },
     {
       "title": "Winona Riders",
@@ -106,6 +93,19 @@
       "sourceKey": "catpass",
       "url": "https://catpass.net/eventos",
       "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/La%20Plata%20feed-dbbdbc05-6316-42cd-bfe5-8223e721d566.webp?alt=media&token=84b5a7d7-7c84-4a83-bcc4-51da884da0c5",
+      "id": 7
+    },
+    {
+      "title": "Ciclo Anual de Conciertos | \"Variaciones sobre un tema de Haydn\" de Johannes Brahms, y \"Misa Criolla\" de Ariel Ramírez |",
+      "cat": "recital",
+      "date": "2026-12-20",
+      "time": "18:00",
+      "venue": "Teatro Argentino — Alberto Ginastera",
+      "city": "La Plata",
+      "source": "Teatro Argentino",
+      "sourceKey": "teatroargentino",
+      "url": "https://teatroargentino.gba.gob.ar/meets/no-season",
+      "flyer": "",
       "id": 8
     },
     {
@@ -213,19 +213,6 @@
       "id": 16
     },
     {
-      "title": "Doble presentación de disco: Fran Cadierno / Matias J. Olmedo",
-      "cat": "recital",
-      "date": "",
-      "time": "20:00",
-      "venue": "",
-      "city": "La Plata",
-      "source": "Alpogo",
-      "sourceKey": "alpogo",
-      "url": "https://alpogo.com/evento/doble-presentacion-de-disco-fran-cadierno-matias-j-olmedo-30485",
-      "flyer": "https://imagenes.alpogo.com/eventos/21eb967f-abb3-4088-9f32-f81a87cec919.webp",
-      "id": 17
-    },
-    {
       "title": "encontranos en",
       "cat": "recital",
       "date": "",
@@ -236,7 +223,7 @@
       "sourceKey": "teatrometrolp",
       "url": "https://www.teatrometrolp.com.ar/",
       "flyer": "https://www.teatrometrolp.com.ar/sistema/uploads/366/images738964656557.png",
-      "id": 18
+      "id": 17
     },
     {
       "title": "Inicio(current)EL TEATROCARTELERANOTICIASCONTACTO",
@@ -249,7 +236,7 @@
       "sourceKey": "teatrometrolp",
       "url": "https://www.teatrometrolp.com.ar/",
       "flyer": "https://www.teatrometrolp.com.ar/sistema/uploads/366/images738964656557.png",
-      "id": 19
+      "id": 18
     },
     {
       "title": "NÉLIDA CORRALÓN  [oportunidad única]",
@@ -262,7 +249,7 @@
       "sourceKey": "casametro",
       "url": "https://casametro.com.ar/evento/nelida-corralon-oportunidad-unica/",
       "flyer": "https://casametro.com.ar/wp-content/uploads/2026/12/web-copianelida-corralon-V2.png",
-      "id": 20
+      "id": 19
     },
     {
       "title": "Teatro Metro.Todos Los Derechos Reservados.",
@@ -275,7 +262,7 @@
       "sourceKey": "teatrometrolp",
       "url": "http://www.misticastudio.com",
       "flyer": "https://www.teatrometrolp.com.arimages/mistica-logo.png",
-      "id": 21
+      "id": 20
     }
   ]
 }
