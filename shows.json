@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T09:07:50.438594",
+  "updated_at": "2026-12-18T15:44:01.882746",
   "source": "scraper-natu-v10",
   "city": "La Plata",
-  "total": 20,
+  "total": 17,
   "events": [
     {
       "title": "CANTAMOS FATAL FIESTA KARAOKE  CON CHARO LOPEZ",
@@ -44,19 +44,6 @@
       "id": 3
     },
     {
-      "title": "Taller Coreográfico 2026: “Watashi Wakaranai” y “Contra el olvido del mundo” | Sábado 19/12 | 20:00",
-      "cat": "recital",
-      "date": "2026-12-19",
-      "time": "20:00",
-      "venue": "Teatro Argentino",
-      "city": "La Plata",
-      "source": "Teatro Argentino",
-      "sourceKey": "teatroargentino",
-      "url": "https://teatroargentino.gba.gob.ar/meets/no-season",
-      "flyer": "",
-      "id": 4
-    },
-    {
       "title": "Winona Riders",
       "cat": "recital",
       "date": "2026-12-19",
@@ -67,33 +54,7 @@
       "sourceKey": "catpass",
       "url": "https://catpass.net/eventos",
       "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/La%20Plata%20feed-dbbdbc05-6316-42cd-bfe5-8223e721d566.webp?alt=media&token=84b5a7d7-7c84-4a83-bcc4-51da884da0c5",
-      "id": 5
-    },
-    {
-      "title": "Ciclo Anual de Conciertos | \"Variaciones sobre un tema de Haydn\" de Johannes Brahms, y \"Misa Criolla\" de Ariel Ramírez |",
-      "cat": "recital",
-      "date": "2026-12-20",
-      "time": "18:00",
-      "venue": "Teatro Argentino — Alberto Ginastera",
-      "city": "La Plata",
-      "source": "Teatro Argentino",
-      "sourceKey": "teatroargentino",
-      "url": "https://teatroargentino.gba.gob.ar/meets/no-season",
-      "flyer": "",
-      "id": 6
-    },
-    {
-      "title": "Taller Coreográfico 2026: “Watashi Wakaranai” y “Contra el olvido del mundo” | Domingo 20/12 | 19:00",
-      "cat": "recital",
-      "date": "2026-12-20",
-      "time": "19:00",
-      "venue": "Teatro Argentino",
-      "city": "La Plata",
-      "source": "Teatro Argentino",
-      "sourceKey": "teatroargentino",
-      "url": "https://teatroargentino.gba.gob.ar/meets/no-season",
-      "flyer": "",
-      "id": 7
+      "id": 4
     },
     {
       "title": "THESSINIESTROS presenta HAMBRE",
@@ -106,7 +67,7 @@
       "sourceKey": "catpass",
       "url": "https://catpass.net/eventos",
       "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/ciudad-de-gatos-historia-efbc93f5-f1ee-4b92-a881-3390e6fcf688.webp?alt=media&token=3ffd8d0c-4814-48e6-ab91-f8904604ce5d",
-      "id": 8
+      "id": 5
     },
     {
       "title": "NAVIGATOS",
@@ -119,7 +80,7 @@
       "sourceKey": "catpass",
       "url": "https://catpass.net/eventos",
       "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/navigatos%20POST-353f0970-4bd2-4134-8154-4ca5232b2ec6.webp?alt=media&token=7999176d-d4e1-411e-9b00-91e4193c80b7",
-      "id": 9
+      "id": 6
     },
     {
       "title": "MORTAL KUMBIA",
@@ -132,7 +93,7 @@
       "sourceKey": "catpass",
       "url": "https://catpass.net/eventos",
       "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/IMG_1992-d408053b-f509-488f-a8c0-0d30e4387991.webp?alt=media&token=c72332aa-2dfa-4b23-9b9b-fb562911d277",
-      "id": 10
+      "id": 7
     },
     {
       "title": "INTRA - Fin de Año",
@@ -145,7 +106,7 @@
       "sourceKey": "catpass",
       "url": "https://catpass.net/eventos",
       "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/AN%CC%83O%20NUEVO%20FEED%20(1)-2fa6bd28-230b-42fa-947e-2b689e79e38f.webp?alt=media&token=cded0b5f-818c-4237-8026-15f1fa202aa1",
-      "id": 11
+      "id": 8
     },
     {
       "title": "LOS AMADOS BAILABLES FESTEJAN CARNAVAL",
@@ -158,7 +119,7 @@
       "sourceKey": "casametro",
       "url": "https://casametro.com.ar/evento/los-amados-bailables-festejan-carnaval/",
       "flyer": "https://casametro.com.ar/wp-content/uploads/2026/12/web_los-amados-carnaval.png",
-      "id": 12
+      "id": 9
     },
     {
       "title": "404",
@@ -171,7 +132,7 @@
       "sourceKey": "passline",
       "url": "https://www.passline.com/",
       "flyer": "https://www.passline.com/error-400/img/passline-01.png",
-      "id": 13
+      "id": 10
     },
     {
       "title": "Botón de Arrep.",
@@ -184,7 +145,7 @@
       "sourceKey": "plateanet",
       "url": "http://qr.afip.gob.ar/?qr=kwtNgkcpGIa54lJJxVAn0A,,",
       "flyer": "https://www.plateanet.com./assets/footer/comodo_2021.svg",
-      "id": 14
+      "id": 11
     },
     {
       "title": "COMPRARObrasTeatrosEticketBeneficiosTérminos y condiciones",
@@ -197,7 +158,7 @@
       "sourceKey": "plateanet",
       "url": "https://www.plateanet.com/reportes",
       "flyer": "https://www.plateanet.comassets/footer/footer_flecha.svg",
-      "id": 15
+      "id": 12
     },
     {
       "title": "encontranos en",
@@ -210,7 +171,7 @@
       "sourceKey": "teatrometrolp",
       "url": "https://www.teatrometrolp.com.ar/",
       "flyer": "https://www.teatrometrolp.com.ar/sistema/uploads/366/images738964656557.png",
-      "id": 16
+      "id": 13
     },
     {
       "title": "Inicio(current)EL TEATROCARTELERANOTICIASCONTACTO",
@@ -223,7 +184,7 @@
       "sourceKey": "teatrometrolp",
       "url": "https://www.teatrometrolp.com.ar/",
       "flyer": "https://www.teatrometrolp.com.ar/sistema/uploads/366/images738964656557.png",
-      "id": 17
+      "id": 14
     },
     {
       "title": "NÉLIDA CORRALÓN  [oportunidad única]",
@@ -236,7 +197,7 @@
       "sourceKey": "casametro",
       "url": "https://casametro.com.ar/evento/nelida-corralon-oportunidad-unica/",
       "flyer": "https://casametro.com.ar/wp-content/uploads/2026/12/web-copianelida-corralon-V2.png",
-      "id": 18
+      "id": 15
     },
     {
       "title": "Teatro Metro.Todos Los Derechos Reservados.",
@@ -249,7 +210,7 @@
       "sourceKey": "teatrometrolp",
       "url": "http://www.misticastudio.com",
       "flyer": "https://www.teatrometrolp.com.arimages/mistica-logo.png",
-      "id": 19
+      "id": 16
     },
     {
       "title": "VIE 18/12 - BRATTERS EN LA PLATA",
@@ -262,7 +223,7 @@
       "sourceKey": "alpogo",
       "url": "https://alpogo.com/evento/vie-1812-bratters-en-la-plata-30585",
       "flyer": "https://imagenes.alpogo.com/eventos/0a5dba0c-37e5-4286-a5c3-2e825b8e5a35.webp",
-      "id": 20
+      "id": 17
     }
   ]
 }
