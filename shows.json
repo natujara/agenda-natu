@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:28:25.966486",
+  "updated_at": "2026-12-23T20:26:12.011565",
   "source": "scraper-natu-v10",
   "city": "La Plata",
   "total": 11,
@@ -57,6 +57,19 @@
       "id": 4
     },
     {
+      "title": "PIAZZOLLA ELECTRÓNICO X NICO SORIN - LA PLATA - CIUDAD DE GATOS",
+      "cat": "recital",
+      "date": "2027-02-20",
+      "time": "20:00",
+      "venue": "",
+      "city": "La Plata",
+      "source": "CatPass",
+      "sourceKey": "catpass",
+      "url": "https://catpass.net/eventos",
+      "flyer": "https://firebasestorage.googleapis.com/v0/b/catpass-eea83.firebasestorage.app/o/CUADRADA-59ebcfd9-c4da-42b4-8f79-667a3e04e95c.webp?alt=media&token=61928e61-be4f-4d9f-adce-45e98ad63b90",
+      "id": 5
+    },
+    {
       "title": "CarteleraCartelera deTodosFebrero 2027",
       "cat": "arte",
       "date": "2027-02-27",
@@ -67,19 +80,6 @@
       "sourceKey": "teatrometrolp",
       "url": "https://www.teatrometrolp.com.ar/entrada/canticuenticos-20-anos-101113",
       "flyer": "https://www.teatrometrolp.com.ar/sistema/uploads/366/entradas/20261221100719_500x450-canti-la-plata-copia.jpg",
-      "id": 5
-    },
-    {
-      "title": "404",
-      "cat": "recital",
-      "date": "",
-      "time": "",
-      "venue": "",
-      "city": "La Plata",
-      "source": "Passline",
-      "sourceKey": "passline",
-      "url": "https://www.passline.com/",
-      "flyer": "https://www.passline.com/error-400/img/passline-01.png",
       "id": 6
     },
     {
