@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-27T00:21:34.577661",
+  "updated_at": "2026-12-27T09:46:21.409572",
   "source": "scraper-natu-v10",
   "city": "La Plata",
-  "total": 9,
+  "total": 11,
   "events": [
     {
       "title": "INTRA - Fin de Año",
@@ -70,6 +70,19 @@
       "id": 5
     },
     {
+      "title": "Caracol a contramano - 20 años - tercera vuelta",
+      "cat": "recital",
+      "date": "",
+      "time": "21:00",
+      "venue": "",
+      "city": "La Plata",
+      "source": "Alpogo",
+      "sourceKey": "alpogo",
+      "url": "https://alpogo.com/evento/caracol-a-contramano-20-anos-tercera-vuelta-30832",
+      "flyer": "https://imagenes.alpogo.com/eventos/75b8cde5-c6b1-43a6-9dfe-e4c6690c4c5b.webp",
+      "id": 6
+    },
+    {
       "title": "COMPRARObrasTeatrosEticketBeneficiosTérminos y condiciones",
       "cat": "teatro",
       "date": "",
@@ -80,7 +93,20 @@
       "sourceKey": "plateanet",
       "url": "https://www.plateanet.com/reportes",
       "flyer": "https://www.plateanet.comassets/footer/footer_flecha.svg",
-      "id": 6
+      "id": 7
+    },
+    {
+      "title": "EN BAJADA en LA PLATA",
+      "cat": "recital",
+      "date": "",
+      "time": "21:00",
+      "venue": "",
+      "city": "La Plata",
+      "source": "Alpogo",
+      "sourceKey": "alpogo",
+      "url": "https://alpogo.com/evento/en-bajada-en-la-plata-30535",
+      "flyer": "https://imagenes.alpogo.com/eventos/85955d94-e691-4892-8849-8d6fc86c49c5.webp",
+      "id": 8
     },
     {
       "title": "encontranos en",
@@ -93,7 +119,7 @@
       "sourceKey": "teatrometrolp",
       "url": "https://www.teatrometrolp.com.ar/",
       "flyer": "https://www.teatrometrolp.com.ar/sistema/uploads/366/images738964656557.png",
-      "id": 7
+      "id": 9
     },
     {
       "title": "Inicio(current)EL TEATROCARTELERANOTICIASCONTACTO",
@@ -106,7 +132,7 @@
       "sourceKey": "teatrometrolp",
       "url": "https://www.teatrometrolp.com.ar/",
       "flyer": "https://www.teatrometrolp.com.ar/sistema/uploads/366/images738964656557.png",
-      "id": 8
+      "id": 10
     },
     {
       "title": "Teatro Metro.Todos Los Derechos Reservados.",
@@ -119,7 +145,7 @@
       "sourceKey": "teatrometrolp",
       "url": "http://www.misticastudio.com",
       "flyer": "https://www.teatrometrolp.com.arimages/mistica-logo.png",
-      "id": 9
+      "id": 11
     }
   ]
 }
