@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T01:37:47.119844",
+  "updated_at": "2026-12-31T10:05:36.051743",
   "source": "scraper-natu-v10",
   "city": "La Plata",
-  "total": 11,
+  "total": 10,
   "events": [
     {
       "title": "INTRA - Fin de Año",
@@ -96,19 +96,6 @@
       "id": 7
     },
     {
-      "title": "EN BAJADA en LA PLATA",
-      "cat": "recital",
-      "date": "",
-      "time": "21:00",
-      "venue": "",
-      "city": "La Plata",
-      "source": "Alpogo",
-      "sourceKey": "alpogo",
-      "url": "https://alpogo.com/evento/en-bajada-en-la-plata-30535",
-      "flyer": "https://imagenes.alpogo.com/eventos/85955d94-e691-4892-8849-8d6fc86c49c5.webp",
-      "id": 8
-    },
-    {
       "title": "encontranos en",
       "cat": "recital",
       "date": "",
@@ -119,7 +106,7 @@
       "sourceKey": "teatrometrolp",
       "url": "https://www.teatrometrolp.com.ar/",
       "flyer": "https://www.teatrometrolp.com.ar/sistema/uploads/366/images738964656557.png",
-      "id": 9
+      "id": 8
     },
     {
       "title": "Inicio(current)EL TEATROCARTELERANOTICIASCONTACTO",
@@ -132,7 +119,7 @@
       "sourceKey": "teatrometrolp",
       "url": "https://www.teatrometrolp.com.ar/",
       "flyer": "https://www.teatrometrolp.com.ar/sistema/uploads/366/images738964656557.png",
-      "id": 10
+      "id": 9
     },
     {
       "title": "Teatro Metro.Todos Los Derechos Reservados.",
@@ -145,7 +132,7 @@
       "sourceKey": "teatrometrolp",
       "url": "http://www.misticastudio.com",
       "flyer": "https://www.teatrometrolp.com.arimages/mistica-logo.png",
-      "id": 11
+      "id": 10
     }
   ]
 }
